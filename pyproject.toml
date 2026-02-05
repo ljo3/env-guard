@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "env-guard"
+name = "environment-guard"
 version = "0.1.0"
 description = "Zero-config environment variable validation - infer types from .env.example, validate at runtime"
 readme = "README.md"
@@ -51,10 +51,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/env-guard"
-Documentation = "https://github.com/yourusername/env-guard#readme"
-Repository = "https://github.com/yourusername/env-guard"
-Issues = "https://github.com/yourusername/env-guard/issues"
+Homepage = "https://github.com/ljo3/env-guard"
+Documentation = "https://github.com/ljo3/env-guard#readme"
+Repository = "https://github.com/ljo3/env-guard"
+Issues = "https://github.com/ljo3/env-guard/issues"
 
 [project.scripts]
 env-guard = "env_guard:main"

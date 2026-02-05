@@ -52,13 +52,13 @@ validate_env()  # That's it. Zero config.
 ## Installation
 
 ```bash
-pip install env-guard
+pip install environment-guard
 ```
 
 For colorized output with Rich:
 
 ```bash
-pip install env-guard[rich]
+pip install environment-guard[rich]
 ```
 
 ## Quick Start
@@ -299,7 +299,7 @@ Contributions welcome! Please read our contributing guidelines first.
 
 ```bash
 # Clone and install dev dependencies
-git clone https://github.com/yourusername/env-guard.git
+git clone https://github.com/ljo3/env-guard.git
 cd env-guard
 pip install -e ".[dev]"
 
